@@ -18,3 +18,21 @@ namespace oops_example_doctor_data_display
         }
     }
 }
+/* OUT PUT
+
+Enter doctor Id
+101
+Enter doctor name
+john
+Enter doctor age
+55
+Enter doctor Fee
+500
+Enter doctor address
+hyd
+Doctor ID is : 101
+Doctor Name  : john
+Doctor Fees : 500
+Doctor Age : 55
+Doctor Doctor Address: hyd
+*/
